@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "tschipp.fakename.mixins",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"PlayerDisplayNameMixin"
+	],
+	"client": [
+		"SocialInteractionsPlayerListMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

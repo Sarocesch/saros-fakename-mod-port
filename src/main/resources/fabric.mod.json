@@ -1,0 +1,33 @@
+{
+    "schemaVersion": 1,
+    "id": "fakename",
+    "version": "${version}",
+    "name": "Fakename",
+    "description": "Fakename adds a way to change the name of players.",
+    "authors": [
+        "Tschipp",
+        "ezTxmMC",
+        "Sarocesch"
+    ],
+    "contact": {},
+    "license": "LGPL-3.0-or-later",
+    "icon": "logo.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "tschipp.fakename.FakeName"
+        ],
+        "client": [
+            "tschipp.fakename.FakeNameClient"
+        ]
+    },
+    "mixins": [
+        "fakename.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.20.1",
+        "minecraft": ">=26.4",
+        "java": ">=25",
+        "fabric-api": "*"
+    }
+}
